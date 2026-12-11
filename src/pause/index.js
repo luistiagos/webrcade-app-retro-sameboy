@@ -12,7 +12,6 @@ import {
   BoltWhiteImage,
   CheatsSettingsEditor,
   CustomPauseScreen,
-  EditorScreen,
   EmojiEventsWhiteImage,
   GamepadWhiteImage,
   KeyboardWhiteImage,
@@ -25,6 +24,7 @@ import {
   GbcBackground,
   TEXT_IDS,
   achievements,
+  ViewControlsEditor,
 } from '@webrcade/app-common';
 
 export class EmulatorPauseScreen extends Component {
@@ -178,7 +178,7 @@ export class EmulatorPauseScreen extends Component {
           />
         ) : null}
         {mode === ModeEnum.CONTROLS ? (
-          <EditorScreen
+          <ViewControlsEditor
             onClose={closeCallback}
             tabs={[
               {
